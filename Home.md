@@ -1,3 +1,4 @@
+# JSRMI[JavaScript Remote Method Interface]
 JavaScript Remote method interface helps to communicate between Server side JS(NodeJs) and Client side JS
 
 ## Basic idea
